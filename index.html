@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html amp lang="id">
     <head>
@@ -120,13 +121,13 @@
 
         <style amp-custom>
             :root {
-                --bg: #050008;
-                --card: #13051f;
-                --text: #f8edff;
-                --muted: #c9aee6;
-                --purple: #7d25ff;
-                --pink: #d64cff;
-                --line: rgba(214, 76, 255, 0.46);
+                --pka-page-bg: #050008;
+                --pka-card-surface: #13051f;
+                --pka-readable-text: #f8edff;
+                --pka-soft-text: #c9aee6;
+                --pka-primary-accent: #7d25ff;
+                --pka-secondary-accent: #d64cff;
+                --pka-border-glow: rgba(214, 76, 255, 0.46);
             }
 
             * {
@@ -136,7 +137,7 @@
             body {
                 margin: 0;
                 font-family: Arial, Helvetica, sans-serif;
-                color: var(--text);
+                color: var(--pka-readable-text);
                 background: #050008;
                 background-image:
                     radial-gradient(
@@ -158,7 +159,7 @@
                 justify-content: center;
             }
 
-            .logo {
+            .pka-brand-shell {
                 padding: 10px 16px;
                 border-radius: 18px;
                 background: linear-gradient(
@@ -166,26 +167,26 @@
                     rgba(125, 37, 255, 0.28),
                     rgba(0, 0, 0, 0.76)
                 );
-                border: 1px solid var(--line);
+                border: 1px solid var(--pka-border-glow);
                 box-shadow: 0 0 28px rgba(125, 37, 255, 0.45);
             }
 
-            .logo-img {
+            .pka-brand-image {
                 width: 100%;
                 max-width: 250px;
             }
 
-            .running-wrap {
+            .pka-ticker-wrap {
                 max-width: 720px;
                 margin: 0 auto 16px;
                 overflow: hidden;
                 background: linear-gradient(90deg, #08000f, #2a0049, #08000f);
-                border-top: 1px solid var(--line);
-                border-bottom: 1px solid var(--line);
+                border-top: 1px solid var(--pka-border-glow);
+                border-bottom: 1px solid var(--pka-border-glow);
                 box-shadow: 0 0 22px rgba(125, 37, 255, 0.36);
             }
 
-            .running-text {
+            .pka-ticker-text {
                 display: inline-block;
                 white-space: nowrap;
                 padding: 11px 0;
@@ -210,7 +211,7 @@
                 padding: 16px;
             }
 
-            .card {
+            .pka-content-card {
                 padding: 18px;
                 border-radius: 22px;
                 background: linear-gradient(
@@ -218,37 +219,37 @@
                     rgba(19, 5, 31, 0.98),
                     rgba(5, 0, 8, 0.98)
                 );
-                border: 1px solid var(--line);
+                border: 1px solid var(--pka-border-glow);
                 box-shadow: 0 0 38px rgba(125, 37, 255, 0.3);
             }
 
-            .hero {
+            .pka-hero-section {
                 display: flex;
                 flex-direction: column;
                 align-items: center;
                 gap: 16px;
             }
 
-            .hero-img {
+            .pka-hero-visual {
                 width: 100%;
                 max-width: 500px;
             }
 
-            .hero amp-img {
+            .pka-hero-section amp-img {
                 border-radius: 24px;
                 overflow: hidden;
                 border: 2px solid rgba(214, 76, 255, 0.45);
                 box-shadow: 0 0 32px rgba(125, 37, 255, 0.48);
             }
 
-            .actions {
+            .pka-action-grid {
                 width: 100%;
                 display: grid;
                 grid-template-columns: 1fr 1fr;
                 gap: 12px;
             }
 
-            .btn {
+            .pka-button {
                 display: block;
                 text-align: center;
                 text-decoration: none;
@@ -259,28 +260,28 @@
                 letter-spacing: 0.4px;
             }
 
-            .btn-primary {
+            .pka-button-main {
                 color: #fff;
-                background: linear-gradient(135deg, var(--purple), var(--pink));
+                background: linear-gradient(135deg, var(--pka-primary-accent), var(--pka-secondary-accent));
                 border: 1px solid rgba(255, 255, 255, 0.25);
                 box-shadow: 0 0 22px rgba(214, 76, 255, 0.38);
             }
 
-            .btn-ghost {
-                color: var(--text);
+            .pka-button-soft {
+                color: var(--pka-readable-text);
                 background: rgba(255, 255, 255, 0.05);
-                border: 1px solid var(--line);
+                border: 1px solid var(--pka-border-glow);
                 box-shadow: 0 0 18px rgba(125, 37, 255, 0.22);
             }
 
-            .info-box {
+            .pka-summary-text {
                 width: 100%;
                 margin-top: 2px;
                 padding: 16px;
                 border-radius: 18px;
                 background: rgba(255, 255, 255, 0.045);
                 border: 1px solid rgba(214, 76, 255, 0.3);
-                color: var(--muted);
+                color: var(--pka-soft-text);
                 font-size: 14px;
                 line-height: 1.7;
                 text-align: center;
@@ -288,12 +289,12 @@
 
             footer {
                 text-align: center;
-                color: var(--muted);
+                color: var(--pka-soft-text);
                 font-size: 13px;
                 padding: 26px 10px 96px;
             }
 
-            .float-nav {
+            .pka-mobile-dock {
                 position: fixed;
                 left: 50%;
                 bottom: 16px;
@@ -304,11 +305,11 @@
                 padding: 8px;
                 border-radius: 18px;
                 background: rgba(12, 0, 22, 0.96);
-                border: 1px solid var(--line);
+                border: 1px solid var(--pka-border-glow);
                 box-shadow: 0 0 32px rgba(125, 37, 255, 0.58);
             }
 
-            .float-nav ul {
+            .pka-mobile-dock ul {
                 list-style: none;
                 margin: 0;
                 padding: 0;
@@ -317,9 +318,9 @@
                 gap: 5px;
             }
 
-            .float-nav a {
+            .pka-mobile-dock a {
                 text-decoration: none;
-                color: var(--text);
+                color: var(--pka-readable-text);
                 display: flex;
                 flex-direction: column;
                 align-items: center;
@@ -330,22 +331,22 @@
                 border-radius: 12px;
             }
 
-            .float-nav svg {
+            .pka-mobile-dock svg {
                 width: 21px;
                 height: 21px;
             }
 
             @media (max-width: 430px) {
-                .actions {
+                .pka-action-grid {
                     grid-template-columns: 1fr;
                 }
-                .logo-img {
+                .pka-brand-image {
                     max-width: 190px;
                 }
-                .card {
+                .pka-content-card {
                     padding: 14px;
                 }
-                .float-nav a {
+                .pka-mobile-dock a {
                     font-size: 9px;
                 }
             }
@@ -354,8 +355,8 @@
 
     <body>
         <header>
-            <div class="logo">
-                <div class="logo-img">
+            <div class="pka-brand-shell">
+                <div class="pka-brand-image">
                     <amp-img
                         src="https://group-tripsmalpelo.b-cdn.net/logo.png"
                         alt="PAITOANGKA"
@@ -367,16 +368,16 @@
             </div>
         </header>
 
-        <div class="running-wrap">
-            <div class="running-text">
-                ✦ PAITOANGKA ✦ Link Login Alternatif Stabil ✦ Terbaik Terlaa ✦
+        <div class="pka-ticker-wrap">
+            <div class="pka-ticker-text">
+                ✦ PAITOANGKA ✦ Link Login Alternatif Stabil ✦ Akses Alternatif Tertata ✦
                 Akses Cepat Mobile Friendly ✦ Navigasi Lebih Tertata ✦
             </div>
         </div>
 
         <main id="home">
-            <section class="card hero">
-                <div class="hero-img">
+            <section class="pka-content-card pka-hero-section">
+                <div class="pka-hero-visual">
                     <amp-img
                         src="https://group-tripsmalpelo.b-cdn.net/scincare.jpg"
                         alt="PAITOANGKA"
@@ -386,30 +387,30 @@
                     ></amp-img>
                 </div>
 
-                <div class="actions">
+                <div class="pka-action-grid">
                     <a
-                        class="btn btn-primary"
+                        class="pka-button pka-button-main"
                         href="https://urlpaito.com/cepatpecah"
                         target="_blank"
                         rel="nofollow noopener"
                         >DAFTAR</a
                     >
                     <a
-                        class="btn btn-ghost"
+                        class="pka-button pka-button-soft"
                         href="https://urlpaito.com/cepatpecah"
                         target="_blank"
                         rel="nofollow noopener"
                         >LOGIN</a
                     >
                     <a
-                        class="btn btn-ghost"
+                        class="pka-button pka-button-soft"
                         href="https://urlpaito.com/cepatpecah"
                         target="_blank"
                         rel="nofollow noopener"
                         >APLIKASI</a
                     >
                     <a
-                        class="btn btn-ghost"
+                        class="pka-button pka-button-soft"
                         href="https://urlpaito.com/cepatpecah"
                         target="_blank"
                         rel="nofollow noopener"
@@ -417,7 +418,7 @@
                     >
                 </div>
 
-                <div class="info-box">
+                <div class="pka-summary-text">
                     PAITOANGKA membawa inspirasi Malpelo's Shark Rock ke dalam
                     lanskap Situs Toto Modern dengan informasi yang tertata,
                     ringan diakses, dan mudah dijelajahi.
@@ -427,7 +428,7 @@
 
         <footer>© PAITOANGKA - Akses Alternatif PHAKPHAK</footer>
 
-        <nav class="float-nav">
+        <nav class="pka-mobile-dock">
             <ul>
                 <li>
                     <a
